@@ -17,7 +17,7 @@ To connect the battery to the current monitor:
 
 For the power:
 
-Connect one of the terminals marked "GND" to the negative battery terminal
-Connect the "+V SENSE" and "+++" to the positive battery terminal - if the cable is long, use an inline fuse.
+* Connect one of the terminals marked "GND" to the negative battery terminal
+* Connect the "+V SENSE" and "+++" to the positive battery terminal (if the cable is very long, use an inline fuse)
 
-Maximum battery voltage 85V
+**Maximum battery voltage 85V**
